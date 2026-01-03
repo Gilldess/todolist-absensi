@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>List_Name</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="content">
+        <div class="add">
+          <p>Add New Data</p>
+          <button id="add">Add</button>
+        </div>
+        <div class="list">
+          <div class="contlist-head">
+            <h3>NameStudent</h3>
+            <h3>Class</h3>
+            <h3>Active</h3>
+            <h3>Action</h3>
+          </div>
+          <div class="container-list">
+            <div class="contlist">
+              <p>agil desta hernanda</p>
+              <p>XII</p>
+              <p>Active</p>
+              <button class="btnDelet">Delete</button>
+            </div>
+            <div class="contlist">
+              <p>fulan binfulanan</p>
+              <p>XII</p>
+              <p>Active</p>
+              <button class="btnDelet">Delete</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="popup">
+        <form class="formData">
+          <p>X</p>
+          <div class="input">
+            <label for="name">Name</label>
+            <input type="text" name="name" />
+          </div>
+          <div class="input">
+            <label for="name">Class</label>
+            <input id="inputClass" type="text" name="class" />
+          </div>
+          <div class="input">
+            <select class="active" name="active" id="active" active>
+              <option value="active">Active</option>
+              <option value="inactive">Inactive</option>
+            </select>
+          </div>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
